@@ -1,0 +1,94 @@
+.filter-container {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+  margin-bottom: 2rem;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filter-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-item label {
+  font-size: 0.8rem;
+  color: #555;
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+}
+
+.filter-item select,
+.filter-item input[type="date"] {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f8f9fa;
+  font-size: 0.9rem;
+  font-family: inherit;
+  box-sizing: border-box;
+  height: 38px;
+  color: #555;
+}
+
+.filter-item input[type="date"]::placeholder {
+  color: #555;
+  opacity: 1;
+}
+
+.filter-item input[type="date"]:not(:placeholder-shown) {
+  color: #212529;
+}
+
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.filter-button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.filter-button.primary {
+  background-color: #8e44ad;
+}
+.filter-button.primary:hover {
+  background-color: #732d91;
+}
+
+.filter-button.advanced {
+  background-color: #3498db;
+}
+.filter-button.advanced:hover {
+  background-color: #217dbb;
+}
+
+.filter-button.excel {
+  background-color: #8e44ad;
+  margin-left: auto;
+}
+.filter-button.excel:hover {
+  background-color: #732d91;
+}

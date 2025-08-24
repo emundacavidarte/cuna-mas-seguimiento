@@ -1,0 +1,36 @@
+/* Paleta de Colores y Variables CSS (Corregida PNCM) */
+:root {
+  --color-primary: rgb(0, 86, 156);      /* Azul Oscuro */
+  --color-secondary: rgb(0, 156, 243);   /* Celeste */
+  --color-success: rgb(189, 211, 0);     /* Verde */
+  --color-danger: rgb(235, 30, 35);       /* Rojo */
+  --color-warning: rgb(255, 185, 0);     /* Naranja/Amarillo */
+  --text-primary: #212529;
+  --text-secondary: #6C757D;
+  --bg-page: #F8F9FA;
+  --bg-card: #FFFFFF;
+  --font-family: 'Roboto', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+.card {
+  background-color: var(--bg-card);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid var(--color-secondary);
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}

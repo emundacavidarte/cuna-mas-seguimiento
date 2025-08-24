@@ -1,0 +1,12 @@
+.local-view-container { padding: 2rem; }
+.breadcrumbs { color: var(--text-secondary); margin: 0; }
+.local-kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.kpi-card-local { text-align: center; }
+.kpi-card-local h4 { margin: 0 0 0.5rem 0; color: var(--text-secondary); }
+.kpi-card-local p { font-size: 1.8rem; font-weight: bold; margin: 0; }
+
+.attendance-table { width: 100%; border-collapse: collapse; }
+.attendance-table th, .attendance-table td { text-align: left; padding: 12px; border-bottom: 1px solid #eee; }
+.attendance-table th { color: var(--text-secondary); }
+.avatar { width: 32px; height: 32px; border-radius: 50%; vertical-align: middle; margin-right: 12px; }
+.action-button { background: none; border: 1px solid var(--color-primary); color: var(--color-primary); padding: 5px 10px; border-radius: 5px; cursor: pointer; }
